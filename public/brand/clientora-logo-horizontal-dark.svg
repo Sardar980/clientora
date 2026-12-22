@@ -1,0 +1,19 @@
+<svg width="268" height="64" viewBox="0 0 268 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CLIENTORA - Manage Clients. Grow Business.">
+  <defs>
+    <linearGradient id="clhd-bg" x1="4" y1="4" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#173863"/>
+      <stop offset="100%" stop-color="#0B1F3A"/>
+    </linearGradient>
+    <linearGradient id="clhd-em" x1="16" y1="44" x2="46" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="6" width="52" height="52" rx="13" fill="url(#clhd-bg)" stroke="#254C7B" stroke-width="1"/>
+  <path d="M40.8 23.6C38.2 19.8 33.9 17.4 29 17.4C21.1 17.4 14.6 23.9 14.6 32C14.6 40.1 21.1 46.6 29 46.6C34 46.6 38.4 44.1 41 40.2" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M35.8 25.1C34 23.5 31.7 22.5 29.2 22.5C24 22.5 19.8 26.8 19.8 32C19.8 37.2 24 41.5 29.2 41.5C32.7 41.5 35.8 39.5 37.4 36.6" stroke="url(#clhd-em)" stroke-width="2.9" stroke-linecap="round"/>
+  <circle cx="42.1" cy="32" r="3.6" fill="#34D399"/>
+  <circle cx="42.1" cy="32" r="1.4" fill="#0B1F3A"/>
+  <text x="68" y="34" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="1.8">CLIENTORA</text>
+  <text x="69" y="48.5" fill="#34D399" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.05">MANAGE CLIENTS. GROW BUSINESS.</text>
+</svg>

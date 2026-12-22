@@ -1,0 +1,159 @@
+<svg width="680" height="490" viewBox="0 0 680 490" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CLIENTORA CRM workspace illustration showing client metrics, lead pipeline, and follow-up schedule">
+  <defs>
+    <linearGradient id="hc-bg" x1="0" y1="0" x2="680" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF6F3"/>
+      <stop offset="55%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2EBF6"/>
+    </linearGradient>
+    <linearGradient id="hc-navy" x1="46" y1="54" x2="180" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E2748"/>
+      <stop offset="100%" stop-color="#07162B"/>
+    </linearGradient>
+    <linearGradient id="hc-chart-area" x1="290" y1="185" x2="290" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="hc-shadow" x="-12%" y="-12%" width="124%" height="130%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0B1F3A" flood-opacity="0.14"/>
+    </filter>
+    <filter id="hc-shadow-sm" x="-15%" y="-15%" width="130%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0B1F3A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Soft geometric backdrop -->
+  <rect x="0" y="0" width="680" height="490" rx="28" fill="url(#hc-bg)"/>
+  <circle cx="595" cy="92" r="88" fill="#10B981" fill-opacity="0.10"/>
+  <circle cx="96" cy="410" r="102" fill="#0B1F3A" fill-opacity="0.06"/>
+
+  <!-- Main CRM Application Window -->
+  <g filter="url(#hc-shadow)">
+    <rect x="46" y="54" width="560" height="368" rx="18" fill="#FFFFFF"/>
+    <rect x="46.5" y="54.5" width="559" height="367" rx="17.5" stroke="#CBD5E1" stroke-opacity="0.8"/>
+
+    <!-- Navy Sidebar -->
+    <path d="M46 72C46 62.0589 54.0589 54 64 54H162V422H64C54.0589 422 46 413.941 46 404V72Z" fill="url(#hc-navy)"/>
+
+    <!-- Sidebar brand dot -->
+    <rect x="66" y="76" width="24" height="24" rx="7" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-opacity="0.45"/>
+    <path d="M83 82.8C81.8 81.2 80 80.2 77.9 80.2C74.5 80.2 71.7 83 71.7 86.5C71.7 90 74.5 92.8 77.9 92.8C80 92.8 81.9 91.7 83 90.1" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="83.6" cy="86.5" r="2" fill="#34D399"/>
+    <rect x="98" y="83" width="44" height="7" rx="3.5" fill="#F8FAFC" fill-opacity="0.88"/>
+    <rect x="98" y="94" width="28" height="4" rx="2" fill="#34D399" fill-opacity="0.75"/>
+
+    <!-- Sidebar nav items -->
+    <rect x="62" y="122" width="84" height="28" rx="8" fill="#10B981" fill-opacity="0.18"/>
+    <circle cx="76" cy="136" r="4" fill="#34D399"/>
+    <rect x="86" y="133" width="46" height="6" rx="3" fill="#FFFFFF"/>
+
+    <circle cx="76" cy="168" r="4" fill="#64748B"/>
+    <rect x="86" y="165" width="40" height="6" rx="3" fill="#94A3B8" fill-opacity="0.65"/>
+
+    <circle cx="76" cy="198" r="4" fill="#64748B"/>
+    <rect x="86" y="195" width="34" height="6" rx="3" fill="#94A3B8" fill-opacity="0.65"/>
+
+    <circle cx="76" cy="228" r="4" fill="#64748B"/>
+    <rect x="86" y="225" width="48" height="6" rx="3" fill="#94A3B8" fill-opacity="0.65"/>
+
+    <circle cx="76" cy="258" r="4" fill="#64748B"/>
+    <rect x="86" y="255" width="38" height="6" rx="3" fill="#94A3B8" fill-opacity="0.65"/>
+
+    <!-- Sidebar bottom local storage badge -->
+    <rect x="62" y="366" width="84" height="36" rx="10" fill="#122E54"/>
+    <circle cx="76" cy="384" r="5" fill="#10B981"/>
+    <rect x="86" y="378" width="46" height="4.5" rx="2.25" fill="#E2E8F0"/>
+    <rect x="86" y="386" width="32" height="4" rx="2" fill="#64748B"/>
+
+    <!-- Top workspace header bar -->
+    <rect x="184" y="74" width="128" height="10" rx="5" fill="#0B1F3A"/>
+    <rect x="184" y="90" width="90" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="504" y="75" width="80" height="24" rx="8" fill="#059669"/>
+    <rect x="520" y="84" width="48" height="6" rx="3" fill="#FFFFFF"/>
+
+    <line x1="162" y1="112" x2="606" y2="112" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- KPI Cards Row -->
+    <rect x="184" y="128" width="124" height="64" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="198" y="142" width="46" height="5" rx="2.5" fill="#64748B"/>
+    <text x="198" y="176" fill="#0B1F3A" font-family="system-ui, sans-serif" font-size="22" font-weight="800">24</text>
+    <rect x="260" y="156" width="34" height="18" rx="9" fill="#ECFDF5"/>
+    <text x="267" y="168.5" fill="#059669" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700">+18%</text>
+
+    <rect x="320" y="128" width="124" height="64" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="334" y="142" width="42" height="5" rx="2.5" fill="#64748B"/>
+    <text x="334" y="176" fill="#0B1F3A" font-family="system-ui, sans-serif" font-size="22" font-weight="800">12</text>
+    <rect x="392" y="156" width="38" height="18" rx="9" fill="#EFF6FF"/>
+    <text x="401" y="168.5" fill="#1D4ED8" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700">OPEN</text>
+
+    <rect x="456" y="128" width="128" height="64" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="470" y="142" width="58" height="5" rx="2.5" fill="#64748B"/>
+    <text x="470" y="176" fill="#059669" font-family="system-ui, sans-serif" font-size="22" font-weight="800">$84k</text>
+    <circle cx="561" cy="165" r="9" fill="#ECFDF5"/>
+    <path d="M557 165L560 168L565.5 162" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Pipeline Growth Area Chart Card -->
+    <rect x="184" y="206" width="248" height="122" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="198" y="220" width="82" height="6" rx="3" fill="#0B1F3A"/>
+    <rect x="366" y="218" width="52" height="14" rx="7" fill="#ECFDF5"/>
+    <rect x="376" y="223" width="32" height="4" rx="2" fill="#059669"/>
+    <!-- subtle grid lines -->
+    <line x1="198" y1="254" x2="418" y2="254" stroke="#F1F5F9" stroke-width="1"/>
+    <line x1="198" y1="280" x2="418" y2="280" stroke="#F1F5F9" stroke-width="1"/>
+    <line x1="198" y1="306" x2="418" y2="306" stroke="#F1F5F9" stroke-width="1"/>
+    <!-- area curve -->
+    <path d="M198 302 C226 296, 240 278, 268 282 C296 286, 314 252, 344 256 C374 260, 392 238, 418 232 L418 312 L198 312 Z" fill="url(#hc-chart-area)"/>
+    <path d="M198 302 C226 296, 240 278, 268 282 C296 286, 314 252, 344 256 C374 260, 392 238, 418 232" stroke="#10B981" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="344" cy="256" r="4.5" fill="#FFFFFF" stroke="#059669" stroke-width="2.2"/>
+    <circle cx="418" cy="232" r="4.5" fill="#10B981"/>
+
+    <!-- Follow-up Checklist Card -->
+    <rect x="444" y="206" width="140" height="122" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="458" y="220" width="66" height="6" rx="3" fill="#0B1F3A"/>
+    <!-- item 1 -->
+    <circle cx="465" cy="249" r="6" fill="#10B981"/>
+    <path d="M462.5 249L464.5 251L467.8 247" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="478" y="246" width="82" height="5" rx="2.5" fill="#94A3B8"/>
+    <!-- item 2 -->
+    <circle cx="465" cy="276" r="6" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.6"/>
+    <rect x="478" y="273" width="70" height="5" rx="2.5" fill="#334155"/>
+    <rect x="554" y="272" width="18" height="8" rx="4" fill="#FEF3C7"/>
+    <!-- item 3 -->
+    <circle cx="465" cy="303" r="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+    <rect x="478" y="300" width="60" height="5" rx="2.5" fill="#475569"/>
+    <rect x="546" y="299" width="26" height="8" rx="4" fill="#ECFDF5"/>
+
+    <!-- Client Table Preview -->
+    <rect x="184" y="340" width="400" height="66" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <!-- row 1 -->
+    <circle cx="204" cy="359" r="8" fill="#0B1F3A"/>
+    <rect x="220" y="356" width="78" height="5.5" rx="2.75" fill="#1E293B"/>
+    <rect x="330" y="356" width="64" height="5" rx="2.5" fill="#94A3B8"/>
+    <rect x="524" y="352" width="46" height="14" rx="7" fill="#ECFDF5"/>
+    <rect x="534" y="357" width="26" height="4" rx="2" fill="#059669"/>
+    <line x1="196" y1="373" x2="572" y2="373" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- row 2 -->
+    <circle cx="204" cy="389" r="8" fill="#059669"/>
+    <rect x="220" y="386" width="92" height="5.5" rx="2.75" fill="#1E293B"/>
+    <rect x="330" y="386" width="52" height="5" rx="2.5" fill="#94A3B8"/>
+    <rect x="518" y="382" width="52" height="14" rx="7" fill="#E0F2FE"/>
+    <rect x="529" y="387" width="30" height="4" rx="2" fill="#0369A1"/>
+  </g>
+
+  <!-- Floating Lead Converted Card (bottom-right overlap) -->
+  <g filter="url(#hc-shadow-sm)">
+    <rect x="444" y="394" width="206" height="68" rx="14" fill="#0B1F3A"/>
+    <circle cx="476" cy="428" r="16" fill="#10B981" fill-opacity="0.22"/>
+    <path d="M469 428L474 433L483 423" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="502" y="422" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Lead Converted</text>
+    <text x="502" y="439" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="10.5">Added to Clients · Notes kept</text>
+  </g>
+
+  <!-- Floating Deal Badge (top-right overlap) -->
+  <g filter="url(#hc-shadow-sm)">
+    <rect x="514" y="24" width="138" height="46" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="536" cy="47" r="9" fill="#ECFDF5"/>
+    <path d="M532 49L535 46L537.5 48L540.5 44.5" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="553" y="44" fill="#0B1F3A" font-family="system-ui, sans-serif" font-size="11" font-weight="800">100% Local</text>
+    <text x="553" y="56.5" fill="#64748B" font-family="system-ui, sans-serif" font-size="9">JSON Ready</text>
+  </g>
+</svg>
